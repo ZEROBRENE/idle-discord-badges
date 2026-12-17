@@ -75,7 +75,7 @@ The app keeps its files (dummy executables, the cached game list, settings and a
 - Time can't be sped up. One hour idled is one hour; going from 2,000 to 5,000 hours takes about 125 days running 24/7.
 - Streaming hours need a real viewer. This app doesn't automate Discord accounts, because self-bots are against Discord's rules.
 - Badge progress may take up to a day to update.
-- Discord can change how detection works at any time, so there's no guarantee the time counts.
+- Discord can change how detection works at any time, so there's no guarantee the time counts
 
 ## Disclaimer
 
