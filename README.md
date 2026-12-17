@@ -83,4 +83,4 @@ Faking game activity may violate Discord's Terms of Service and could lead to ba
 
 ## License and credits
 
-[MIT License](LICENSE). The original Discord Badge Idler was created by [CW106](https://github.com/CW106/discord-badge-idler). [ZEROBRENE](https://github.com/ZEROBRENE) fixed most of the bugs in this version, including button placement errors.h
+[MIT License](LICENSE). The original Discord Badge Idler was created by [CW106](https://github.com/CW106/discord-badge-idler). [ZEROBRENE](https://github.com/ZEROBRENE) fixed most of the bugs in this version, including button placement errors.
