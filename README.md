@@ -28,7 +28,7 @@ It doesn't need your Discord token and doesn't modify the Discord app. Nothing i
 
 A GitHub Actions workflow compiles the ZIP and EXE versions to native code with Nuitka on every update. All versions need Windows 10 or 11 and the Discord desktop app, open and signed in.
 
-Older versions (v1.2 and later) are on the [Releases](../../releases) page, and [CHANGELOG.md](CHANGELOG.md) lists what changed in each one.
+Older versions (v1.2 and later) are on the [Releases](../../releases) page, and [CHANGELOG.md](CHANGELOG.md) lists what changed in each one
 
 ### If your antivirus blocks it
 
